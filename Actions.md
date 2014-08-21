@@ -76,4 +76,34 @@ If no curve is specified, Scrollster applies a `linear` curve. This means that t
 * `spring`: Action bounces quickly back and forth between the start and final values before settling in to the final value.
 
 ### Curves from Easing
-* 
+The behaviors of these curves are complicated. I recommend experimenting with them to see what they do. It can be a lot of fun.
+* `inQuad`
+* `outQuad`
+* `inOutQuad`
+* `inCubic`
+* `outCubic`
+* `inOutCubic`
+* `inQuart`
+* `outQuart`
+* `inOutQuart`
+* `inQuint`
+* `outQuint`
+* `inOutQuint`
+* `inSine`
+* `outSine`
+* `inOutSine`
+* `inExpo`
+* `outExpo`
+* `inOutExpo`
+* `inCirc`
+* `outCirc`
+* `inOutCirc`
+* `inElasitc`
+* `outElastic`
+* `inOutElastic`
+* `inBack`
+* `outBack`
+* `inOutBack`
+* `inBounce`
+* `outBounce`
+* `inOutBounce`
