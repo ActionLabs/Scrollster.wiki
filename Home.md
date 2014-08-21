@@ -1,10 +1,10 @@
 Welcome to the Scrollster wiki!
 
-[[Backlog|backlog]]
-
 [[Actors]]
 
 [[Actions]]
+
+[[Backlog|backlog]]
 
 [[General design notes|general-design-notes]].
 
