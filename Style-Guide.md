@@ -125,7 +125,7 @@ When writing any block of code that is logically subordinate to the line immedia
 
     // This comparison evaluates to true, because after type coercion, zero and the empty string are equal.
     if(0 == ''){
-        alert('looks like they're equal');
+        alert('looks like they\'re equal');
     }
     ```
 * Use function statements for internal subroutines and function assignment for external methods. 
