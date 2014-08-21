@@ -13,3 +13,9 @@ The general layout of an action is this:
     }
 },
 ```
+
+### Position Action
+Type: `'position'`
+Available Properties:
+  * ScaleX: (Integer) the distance along the x axis to move the actor for each tick of the scroll
+  * ScaleY: (Integer) the distance along the y axis to move the actor for each tick of the scroll. ()
