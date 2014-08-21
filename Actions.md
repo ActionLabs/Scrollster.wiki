@@ -25,7 +25,7 @@ Setting a value to `0` will prevent the actor from moving in that direction.
 ### Move To Action
 Type: `'moveTo'`
 Available Properties:
-  * `location:` (Array with a pair of integers or strings) e.g. `['50%', '50%']` or `[100, 200]`. Represents the x and y position to move an actor to over the duration of the scroll. If you specify a value as a string ending in a % sign, then it will be interpreted as a percentage of the screen size. If you specify a value as an integer, it will be interpreted as a number of screen pixels.
+  * `location:` (Array with a pair of integers or strings) e.g. `['50%', '50%']` or `[100, 200]`. Represents the x and y position to move an actor to over the duration of the scroll. The center of the actor will be positioned at this point when the action is complete. If you specify a value as a string ending in a % sign, then it will be interpreted as a percentage of the screen size. If you specify a value as an integer, it will be interpreted as a number of screen pixels.
   * `curve:` (Optional, String) See information about curves below.
 
 ### Opacity Action
