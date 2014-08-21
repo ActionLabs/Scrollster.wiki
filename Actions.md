@@ -17,10 +17,10 @@ The general layout of an action is this:
 ### Position Action
 Type: `'position'`
 Available Properties:
-  * `scaleX:` (Integer) the distance along the x axis to move the actor for each tick of the scroll
-  * `scaleY:` (Integer) the distance along the y axis to move the actor for each tick of the scroll. Note negative values move down the screen, positive values move up. If you want the actor to move up the screen the way content usually does by default, set this value to 1.
+  * `scaleX:` (Float) the distance along the x axis to move the actor for each tick of the scroll
+  * `scaleY:` (Float) the distance along the y axis to move the actor for each tick of the scroll. Note negative values move down the screen, positive values move up. If you want the actor to move up the screen the way content usually does by default, set this value to `1`.
 
-Setting a value to 0 will prevent the actor from moving in that direction.
+Setting a value to `0` will prevent the actor from moving in that direction.
 
 ### Move To Action
 Type: `'moveTo'`
@@ -31,5 +31,11 @@ Available Properties:
 ### Opacity Action
 Type: `'opacity'`
 Available Properties:
-  * `finalOpacity:` (Optional, Integer) A value between 0 and 1 inclusive indicating what the actor's opacity should be at the end of the scroll range. 0 is complete transparent and 1 is completed opaque. If this value isn't specified, 1 is assumed.
+  * `finalOpacity:` (Optional, Float) A value between `0` and `1` inclusive indicating what the actor's opacity should be at the end of the scroll range. `0` is complete transparent and `1` is completed opaque. If this value isn't specified, `1` is assumed.
   * `curve:` (Optional, String) See information about curves below.
+
+### Rotate Action
+Type: `'rotate'`
+Available Properties:
+  * `axis:` (String) Valid values are `'x'`, `'y'`, or `'z'` which indicate the axis about which to rotate the actor. The axis is placed at the middle of the actor. 
+  * `'scale:` (Float) The higher the value the faster the rotation will occur in relation to the change in scroll value. Positive values move rotate clockwise, negative values rotate counter-clockwise.
