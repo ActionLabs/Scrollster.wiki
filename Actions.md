@@ -18,4 +18,12 @@ The general layout of an action is this:
 Type: `'position'`
 Available Properties:
   * ScaleX: (Integer) the distance along the x axis to move the actor for each tick of the scroll
-  * ScaleY: (Integer) the distance along the y axis to move the actor for each tick of the scroll. ()
+  * ScaleY: (Integer) the distance along the y axis to move the actor for each tick of the scroll. Note negative values move down the screen, positive values move up. If you want the actor to move up the screen the way content usually does by default, set this value to 1.
+
+Setting a value to 0 will prevent the actor from moving in that direction.
+
+### Move To Action
+Type: `'moveTo'`
+Available Properties:
+  * location: (Array with a pair of integers or strings) e.g. ['50%', '50%'] or [100, 200]. Represents the x and y position to move an actor to over the duration of the scroll. If you specify a value as a string ending in a % sign, then it will be interpreted as a percentage of the screen size. If you specify a value as an integer, it will be interpreted as a number of screen pixels.
+  * Curve: (Optional, String) See information about curves below.
