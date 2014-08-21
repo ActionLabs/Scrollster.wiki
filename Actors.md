@@ -16,3 +16,9 @@ The general layout of an actor looks like this:
     }
 }
 ```
+
+### Actor Values:
+* `type:` (String) Type of actor. Valid values are `'html'` and `'image'`. These impact what the content values need to be.
+* `content:` (String) Content for the actor. If the actor type is `html` then this string is the HTML that will display in the actor. If the actor type is `image` then this string is the url to the image to display in the actor.
+* `size:` (Array of two integers or strings) e.g. `['50%', '50%']` or `[100, 200]`. Size of the actor on the stage. If you specify a value as a string ending in a % sign, then it will be interpreted as a percentage of the screen size. If you specify a value as an integer, it will be interpreted as a number of screen pixels.
+* `position:` (Array of two integers or strings) e.g. `['50%', '50%']` or `[100, 200]`. The initial position of the actor on the stage. Position is calculated from the center of the actor. If you specify a value as a string ending in a % sign, then it will be interpreted as a percentage of the screen size. If you specify a value as an integer, it will be interpreted as a number of screen pixels.
