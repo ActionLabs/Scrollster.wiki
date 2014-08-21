@@ -50,7 +50,30 @@ Available Properties:
 ### Scale Action
 Type: `'scale'`
 Available Properties:
-  * `'changeRatioX:'` (Float) An integer by which to scale the actor in the x direction. Positive values grow the actor, negative values shrink it.
-  * `'changeRatioY:'` (Float) An integer by which to scale the actor in the y direction. Positive values grow the actor, negative values shrink it.
+  * `'changeRatioX:'` (Float) A value by which to scale the actor in the x direction. Positive values grow the actor, negative values shrink it.
+  * `'changeRatioY:'` (Float) A value by which to scale the actor in the y direction. Positive values grow the actor, negative values shrink it.
+  * `curve:` (Optional, String) See information about curves below.
 
-### 
+### Skew Action
+Type: `'skew'`
+Available Properties:
+  * scaleX: (Float, Optional) A value by which to scale the actor along the x axis. (This will not be obvious if the actor has not been rotated.) If not specified, this value is `0`.
+  * scaleY: (Float, Optional) A value by which to scale the actor along the y axis. If not specified, this value is `0`.
+  * scaleZ: (Float, Optional) A value by which to scale the actor along the z axis. If not specified, this value is `0`.
+  * `curve:` (Optional, String) See information about curves below.
+
+## Curves
+Curves or easing curves are functions that modify the rate of change of an action over it's range. These can had live and realism to an animation. The curve functions are taken directly from the famous `Easing` and `TweenTransition` objects.
+
+If no curve is specified, Scrollster applies a `linear` curve. This means that the rate of change for the duration of the action.
+
+### Curves from TweenTransition
+* `linear`: Rate of change remains constant.
+* `easeIn`: Action starts slowly and speeds up towards the end.
+* `easeOut`: Action starts quickly and slows down towards the end.
+* `easeInOut`: Action starts slowly builds faster and then slows again towards the end.
+* `easeOutBounce`: Action starts quickly and slows towards the end of the action, then recoils slightly before settling in to the final value.
+* `spring`: Action bounces quickly back and forth between the start and final values before settling in to the final value.
+
+### Curves from Easing
+* 
