@@ -1,7 +1,7 @@
 There are currently 7 actions available in Scrollster.
 
 The general layout of an action is this:
-```
+```javascript
 {
     actor: 'Demo Actor', // (String) Which actor this action applies to
     start: 600, // (Positive Integer) How far along the scroll to start applying this action
