@@ -36,9 +36,9 @@ When writing any block of code that is logically subordinate to the line immedia
         ```javascript
         // bad:
         transmogrify({
-          a: {
-            b: function(){
-            }
+            a: {
+              b: function(){
+              }
         }});
         ```
 
