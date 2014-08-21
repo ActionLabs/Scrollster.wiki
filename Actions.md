@@ -39,3 +39,18 @@ Type: `'rotate'`
 Available Properties:
   * `axis:` (String) Valid values are `'x'`, `'y'`, or `'z'` which indicate the axis about which to rotate the actor. The axis is placed at the middle of the actor. 
   * `'scale:` (Float) The higher the value the faster the rotation will occur in relation to the change in scroll value. Positive values move rotate clockwise, negative values rotate counter-clockwise.
+
+### Rotate To Action
+Type: `'rotateTo'`
+Available Properties:
+  * `axis:` (String) Valid values are `'x'`, `'y'`, or `'z'` which indicate the axis about which to rotate the actor. The axis is placed at the middle of the actor.
+  * `angleInDegrees:` (Float) The total number of agrees to rotate the actor over the scroll range. Positive values rotate clockwise and negative values rotate counter-clockwise.
+  * `curve:` (Optional, String) See information about curves below.
+
+### Scale Action
+Type: `'scale'`
+Available Properties:
+  * `'changeRatioX:'` (Float) An integer by which to scale the actor in the x direction. Positive values grow the actor, negative values shrink it.
+  * `'changeRatioY:'` (Float) An integer by which to scale the actor in the y direction. Positive values grow the actor, negative values shrink it.
+
+### 
