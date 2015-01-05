@@ -8,4 +8,3 @@
 * Document the Stage - Actor - Action model and how to create various effects using the component.
 * Optimize the UI to remove actors from the render tree when they no longer exist in the scroll range. (Could be done with show hide.)
 * Refactor director / actionFactory interface to take advantage of object's options pattern.
-* Move the setting of the keyboard break points from the StageView and include as part of the action definition.
