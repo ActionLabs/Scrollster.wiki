@@ -6,6 +6,7 @@ The general layout of an action is this:
     actor: 'Demo Actor', // (String) Which actor this action applies to
     start: 600, // (Positive Integer) How far along the scroll to start applying this action
     stop: 1000, // (Positive Integer) How far along the scroll to stop applying this action
+    setBreak: true, // (boolean, optional) When set and truthy, sets a keyboard breakpoint at the stop of this action.
     type: 'moveTo', // (String) The type of action. (moveTo makes the option move from where it is to the specified location)
     properties: {
         location: [720, 450], // (Array of 2 items that can be numbers or strings)The destination in pixels
